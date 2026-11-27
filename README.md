@@ -19,7 +19,7 @@ $APP_ROOT/.devpanel/hooks/<originBranch>/<hook_name>.sh
 
 ```bash
 cd $APP_ROOT/.devpanel
-git clone https://github.com/devpanel/devpanel-node-cli hooks
+git clone https://github.com/devpanel/hooks hooks
 ```
 
 3. The `hooks/` directory is now available at `$APP_ROOT/.devpanel/hooks/`.  
